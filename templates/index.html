@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق شمس الجحدري</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fff7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #8e3157, #c96b8d);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            background: white;
+            color: #8e3157;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #8e3157;
+        }
+
+        .dresses {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .dress-image {
+            height: 180px;
+            background: #f3d7e1;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #8e3157;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            margin-bottom: 12px;
+            color: #666;
+        }
+
+        .book {
+            display: inline-block;
+            background: #8e3157;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            background: #8e3157;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>أهلًا بكم في تطبيق شمس الجحدري 👗</h1>
+    <p>نظام حجز الفساتين لمناسباتكم</p>
+    <a href="#dresses" class="button">تصفح الفساتين</a>
+</header>
+
+<div class="container" id="dresses">
+
+    <h2 class="title">فساتيننا المميزة ✨</h2>
+
+    <div class="dresses">
+
+        <div class="card">
+            <div class="dress-image">👗</div>
+            <h3>فستان الأناقة</h3>
+            <p>اللون: وردي</p>
+            <p>السعر: 25,000 ريال</p>
+            <a href="#" class="book">احجز الآن</a>
+        </div>
+
+        <div class="card">
