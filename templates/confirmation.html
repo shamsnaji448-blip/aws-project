@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأكيد الحجز | شمس الجحدري</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #fff7fa;
+            color: #333;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #6d214f, #b85c88);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 22px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 6px 25px rgba(0,0,0,.1);
+        }
+
+        .success {
+            font-size: 70px;
+        }
+
+        h1 {
+            color: #6d214f;
+        }
+
+        .details {
+            background: #f8e5ee;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: right;
+            margin: 25px 0;
+        }
+
+        .details p {
+            margin: 12px 0;
+        }
+
+        .details strong {
+            color: #6d214f;
+        }
+
+        .home {
+            display: inline-block;
+            background: #6d214f;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>👑 شمس الجحدري</h2>
+    <p>للأزياء والمناسبات</p>
+</div>
+
+<div class="container">
+    <div class="card">
+
+        <div class="success">✅</div>
+
+        <h1>تم استلام الحجز بنجاح</h1>
+
+        <p>شكرًا لك، تم تسجيل بيانات الحجز.</p>
+
+        <div class="details">
+            <p><strong>اسم العميل:</strong> {{ name }}</p>
+            <p><strong>رقم الهاتف:</strong> {{ phone }}</p>
+            <p><strong>المنتج:</strong> {{ product }}</p>
+            <p><strong>المقاس:</strong> {{ size }}</p>
+            <p><strong>تاريخ الحجز:</strong> {{ date }}</p>
+        </div>
+
+        <p>سيتم التواصل معك لتأكيد الحجز النهائي.</p>
+
+        <br>
+
+        <a href="/" class="home">العودة للرئيسية 🏠</a>
+
+    </div>
+</div>
+
+</body>
+</html>
